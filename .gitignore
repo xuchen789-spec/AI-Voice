@@ -1,0 +1,51 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Local Secrets & Environment-Specific Configs
+local_config.json
+resolve_bridge/client_config.json
+hub_admin/roles_map.json
+models/catalog.json
+
+# Third-Party Engines & Portable Runtimes
+GPT-SoVITS/
+Applio/
+python/
+tools/
+
+# Model Weights, Audio Assets & Datasets
+models/
+projects/
+datasets/
+raw_audio/
+*_raw_audio/
+outputs/
+backups/
+cache/
+logs/
+dist/
+*.pth
+*.ckpt
+*.index
+*.onnx
+*.safetensors
+*.bin
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.zip
+*.log
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

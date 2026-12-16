@@ -1,0 +1,18 @@
+{
+  "roles": {
+    "role_a": {
+      "project": "DemoProject",
+      "label": "角色A (role_a)",
+      "aliases": ["角色A", "role_a"],
+      "default_pitch": 0,
+      "refs": [
+        {
+          "key": "default",
+          "emotion": "默认",
+          "wav": "./datasets/gptsovits/role_a/wavs/sample_001.wav",
+          "text": "这是一条用于情绪锚定的示例参考台词。"
+        }
+      ]
+    }
+  }
+}

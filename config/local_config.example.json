@@ -1,0 +1,9 @@
+{
+  "nas_root": "<SHARED_STORAGE_UNC_OR_MOUNT_PATH>",
+  "admin_host_url": "http://<SERVER_HOST>:7865/client/report",
+  "models_dir": "./models",
+  "gsv_root": "./GPT-SoVITS",
+  "applio_root": "./Applio",
+  "default_naming_template": "{seq:03d}_{char}_{record_id}.wav",
+  "idle_unload_sec": 300
+}

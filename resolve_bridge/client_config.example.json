@@ -1,0 +1,15 @@
+{
+  "server_url": "http://<SERVER_HOST>:7865",
+  "output_dir": "./outputs/resolve_bridge",
+  "ffmpeg_path": "",
+  "ffprobe_path": "",
+  "target_track_name": "AI_Voice",
+  "media_pool_bin_name": "AI_Voice",
+  "auto_start_local_server": false,
+  "local_server_python": "",
+  "local_server_script": "",
+  "default_mute_original": true,
+  "default_add_fades": true,
+  "default_fade_frames": 1,
+  "default_clip_color": "Purple"
+}
